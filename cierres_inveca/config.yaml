@@ -1,0 +1,24 @@
+# Parametros del cierre.
+# El periodo se pisa por linea de comando con --periodo AAAA-MM.
+# Si no se indica, el script usa siempre el MES ANTERIOR al actual.
+
+carpeta_salidas: "salidas"
+
+# Master Producto: aporta SubGrupo y Fruta al Consolidado.
+# Version elegida: 3-INVECA/FINANZAS (104 codigos).
+# Si cambias de archivo, cambia esta ruta -- no hay copia dentro del proyecto,
+# el script lee directo de OneDrive.
+ruta_master_producto: "C:/Users/COORDIN/KAIZEN HOLDINGS/Inteligencia de Negocios - Documentos/3-INVECA/FINANZAS/Master Producto.xlsx"
+
+# Activaciones: desde cuando se arrastra el historico en el archivo.
+# El query original arrancaba en 2025-01-01.
+activaciones_desde: "2025-01-01"
+
+# Clientes a excluir del reporte del Gerente General.
+# Vacio = no se excluye a nadie. Las ventas a empleados (GLOBAL ISELA FOODS)
+# ya salen identificadas como VENTA INTERNA en la columna Clasificacion, asi
+# que se pueden filtrar al leer el reporte sin que el total deje de cuadrar.
+# Para reproducir el archivo del colega tal cual, poner:
+#   clientes_excluidos:
+#     - "GLOBAL ISELA FOODS, C.A"
+clientes_excluidos: []

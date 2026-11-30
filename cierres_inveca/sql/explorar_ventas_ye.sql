@@ -1,0 +1,10 @@
+-- Columnas de EMP009_A.dbo.VENTAS_YE. Es la tabla que ya usan Activaciones y
+-- TOP 10, y puede que traiga RUTA / ESTADO / Clasificacion ya resueltas.
+SELECT
+    ORDINAL_POSITION,
+    COLUMN_NAME,
+    DATA_TYPE,
+    CHARACTER_MAXIMUM_LENGTH AS largo
+FROM EMP009_A.INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'VENTAS_YE'
+ORDER BY ORDINAL_POSITION;

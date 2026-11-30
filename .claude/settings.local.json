@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($py = Get-Command python -ErrorAction SilentlyContinue; if \\($py\\) { \"python: \" + $py.Source; python --version } else { \"python: NO ENCONTRADO\" }; $py3 = Get-Command py -ErrorAction SilentlyContinue; if \\($py3\\) { \"py launcher: \" + $py3.Source } else { \"py launcher: NO\" }; $git = Get-Command git -ErrorAction SilentlyContinue; if \\($git\\) { \"git: \" + $git.Source } else { \"git: NO ENCONTRADO\" })",
+      "Bash(find /c/Users/COORDIN -maxdepth 4 -iname \"Master*Producto*.xlsx\" 2>/dev/null | head -20)",
+      "Bash(./.venv/Scripts/python.exe -c ' *)"
+    ]
+  }
+}
